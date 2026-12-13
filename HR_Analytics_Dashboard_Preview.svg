@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">HR Analytics Dashboard – Pakistan</title>
+<desc id="desc">Static 16 by 9 dashboard preview with KPIs, workforce, salary, attrition, performance, training, and demographic charts from 1,000 simulated employee rows. Filter chips are visual only; interactive Power BI report is not included in this preview.</desc>
+<rect width="1600" height="900" fill="#EFF4F8"/>
+<rect x="0" y="0" width="1600" height="76" fill="#12314D"/>
+<text x="32.0" y="34.0" font-family="Segoe UI, Arial, sans-serif" font-size="25px" font-weight="600" fill="#FFFFFF" text-anchor="start">HR Analytics Dashboard – Pakistan</text>
+<text x="32.0" y="59.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="400" fill="#D5E4F0" text-anchor="start">People, pay, performance and retention | 1,000 simulated employee records</text>
+<rect x="1320" y="20" width="245" height="34" rx="17" fill="#1C4567"/>
+<text x="1442.0" y="42.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="500" fill="#E8F2FA" text-anchor="middle">SIMULATED DATA  •  POWER BI PREVIEW</text>
+<rect x="30" y="89" width="220" height="35" rx="7" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="42.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="500" fill="#687C8F" text-anchor="start">Department  ▾</text>
+<rect x="262" y="89" width="182" height="35" rx="7" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="274.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="500" fill="#687C8F" text-anchor="start">City  ▾</text>
+<rect x="456" y="89" width="182" height="35" rx="7" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="468.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="500" fill="#687C8F" text-anchor="start">Gender  ▾</text>
+<rect x="650" y="89" width="235" height="35" rx="7" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="662.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="500" fill="#687C8F" text-anchor="start">Employment Type  ▾</text>
+<rect x="897" y="89" width="195" height="35" rx="7" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="909.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="12px" font-weight="500" fill="#687C8F" text-anchor="start">Attrition  ▾</text>
+<text x="1568.0" y="112.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="end">Filter mockup — slicers planned in PBIX</text>
+<rect x="28.0" y="136" width="377.0" height="82" rx="10" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<rect x="28.0" y="136" width="5" height="82" rx="2.5" fill="#2D78B7"/>
+<text x="45.0" y="158.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="600" fill="#687C8F" text-anchor="start">TOTAL EMPLOYEES</text>
+<text x="45.0" y="188.0" font-family="Segoe UI, Arial, sans-serif" font-size="23px" font-weight="600" fill="#12314D" text-anchor="start">1,000</text>
+<text x="45.0" y="206.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="start">unique employee IDs</text>
+<rect x="417.0" y="136" width="377.0" height="82" rx="10" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<rect x="417.0" y="136" width="5" height="82" rx="2.5" fill="#1D9A9A"/>
+<text x="434.0" y="158.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="600" fill="#687C8F" text-anchor="start">AVERAGE MONTHLY SALARY</text>
+<text x="434.0" y="188.0" font-family="Segoe UI, Arial, sans-serif" font-size="23px" font-weight="600" fill="#12314D" text-anchor="start">PKR 187,975</text>
+<text x="434.0" y="206.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="start">PKR per employee</text>
+<rect x="806.0" y="136" width="377.0" height="82" rx="10" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<rect x="806.0" y="136" width="5" height="82" rx="2.5" fill="#E49A36"/>
+<text x="823.0" y="158.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="600" fill="#687C8F" text-anchor="start">ATTRITION RATE</text>
+<text x="823.0" y="188.0" font-family="Segoe UI, Arial, sans-serif" font-size="23px" font-weight="600" fill="#12314D" text-anchor="start">6.4%</text>
+<text x="823.0" y="206.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="start">64 attrition records</text>
+<rect x="1195.0" y="136" width="377.0" height="82" rx="10" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<rect x="1195.0" y="136" width="5" height="82" rx="2.5" fill="#1B5E91"/>
+<text x="1212.0" y="158.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="600" fill="#687C8F" text-anchor="start">AVERAGE PERFORMANCE</text>
+<text x="1212.0" y="188.0" font-family="Segoe UI, Arial, sans-serif" font-size="23px" font-weight="600" fill="#12314D" text-anchor="start">3.10 / 5</text>
+<text x="1212.0" y="206.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="start">mean rating</text>
+<g transform="translate(28.0,232.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Employees by Department</text>
+<text x="15.0" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Information Technology</text>
+<rect x="150" y="45.1" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="45.1" width="284.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">200</text>
+<text x="15.0" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sales</text>
+<rect x="150" y="59.2" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="59.2" width="246.2" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">173</text>
+<text x="15.0" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Operations</text>
+<rect x="150" y="73.4" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="73.4" width="227.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">160</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Finance</text>
+<rect x="150" y="87.5" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="87.5" width="210.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">148</text>
+<text x="15.0" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Marketing</text>
+<rect x="150" y="101.6" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="101.6" width="168.0" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">118</text>
+<text x="15.0" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Customer Service</text>
+<rect x="150" y="115.8" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="115.8" width="156.6" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">110</text>
+<text x="15.0" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Human Resources</text>
+<rect x="150" y="129.9" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="129.9" width="129.5" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">91</text>
+</g>
+<g transform="translate(546.7,232.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Employees by City</text>
+<text x="15.0" y="50.5" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Karachi</text>
+<rect x="118" y="43.0" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="43.0" width="316.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="50.5" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">314</text>
+<text x="15.0" y="60.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Lahore</text>
+<rect x="118" y="52.9" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="52.9" width="210.8" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="60.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">209</text>
+<text x="15.0" y="70.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Islamabad</text>
+<rect x="118" y="62.8" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="62.8" width="160.4" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="70.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">159</text>
+<text x="15.0" y="80.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Rawalpindi</text>
+<rect x="118" y="72.7" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="72.7" width="96.8" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="80.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">96</text>
+<text x="15.0" y="90.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Faisalabad</text>
+<rect x="118" y="82.5" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="82.5" width="74.6" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="90.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">74</text>
+<text x="15.0" y="100.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Peshawar</text>
+<rect x="118" y="92.5" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="92.5" width="46.4" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="100.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">46</text>
+<text x="15.0" y="109.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Multan</text>
+<rect x="118" y="102.4" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="102.4" width="40.3" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="109.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">40</text>
+<text x="15.0" y="119.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Hyderabad</text>
+<rect x="118" y="112.2" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="112.2" width="28.2" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="119.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">28</text>
+<text x="15.0" y="129.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Quetta</text>
+<rect x="118" y="122.2" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="122.2" width="18.2" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="129.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">18</text>
+<text x="15.0" y="139.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sialkot</text>
+<rect x="118" y="132.1" width="316.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="118" y="132.1" width="16.1" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="139.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">16</text>
+</g>
+<g transform="translate(1065.3,232.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Gender Distribution</text>
+<text x="15.0" y="62.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Male</text>
+<rect x="104" y="54.5" width="330.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="104" y="54.5" width="330.7" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="62.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">722</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Female</text>
+<rect x="104" y="87.5" width="330.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="104" y="87.5" width="126.9" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">277</text>
+<text x="15.0" y="128.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Non-binary</text>
+<rect x="104" y="120.5" width="330.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="104" y="120.5" width="2.0" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="128.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">1</text>
+</g>
+<g transform="translate(28.0,390.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Average Salary by Department</text>
+<text x="15.0" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sales</text>
+<rect x="150" y="45.1" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="45.1" width="284.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">216k</text>
+<text x="15.0" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Information Technology</text>
+<rect x="150" y="59.2" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="59.2" width="271.1" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">206k</text>
+<text x="15.0" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Finance</text>
+<rect x="150" y="73.4" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="73.4" width="236.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">180k</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Operations</text>
+<rect x="150" y="87.5" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="87.5" width="236.6" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">180k</text>
+<text x="15.0" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Marketing</text>
+<rect x="150" y="101.6" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="101.6" width="233.4" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">177k</text>
+<text x="15.0" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Customer Service</text>
+<rect x="150" y="115.8" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="115.8" width="224.8" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">171k</text>
+<text x="15.0" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Human Resources</text>
+<rect x="150" y="129.9" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="129.9" width="209.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">159k</text>
+</g>
+<g transform="translate(546.7,390.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Average Salary by Job Role · Top 8</text>
+<text x="15.0" y="51.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sales Manager</text>
+<rect x="178" y="44.2" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="44.2" width="256.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="51.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">320k</text>
+<text x="15.0" y="64.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Finance Manager</text>
+<rect x="178" y="56.6" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="56.6" width="252.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="64.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">315k</text>
+<text x="15.0" y="76.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Service Manager</text>
+<rect x="178" y="68.9" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="68.9" width="251.3" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="76.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">313k</text>
+<text x="15.0" y="88.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Marketing Manager</text>
+<rect x="178" y="81.3" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="81.3" width="250.3" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="88.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">312k</text>
+<text x="15.0" y="101.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">IT Manager</text>
+<rect x="178" y="93.7" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="93.7" width="247.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="101.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">309k</text>
+<text x="15.0" y="113.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Operations Manager</text>
+<rect x="178" y="106.1" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="106.1" width="245.9" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="113.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">306k</text>
+<text x="15.0" y="125.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Key Account Manager</text>
+<rect x="178" y="118.4" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="118.4" width="245.0" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="125.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">305k</text>
+<text x="15.0" y="138.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">HR Manager</text>
+<rect x="178" y="130.8" width="256.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="178" y="130.8" width="230.0" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="138.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">287k</text>
+</g>
+<g transform="translate(1065.3,390.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Attrition by Department · count / rate</text>
+<text x="15.0" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Information Technology</text>
+<rect x="150" y="45.1" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="45.1" width="284.7" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">12 · 6%</text>
+<text x="15.0" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sales</text>
+<rect x="150" y="59.2" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="59.2" width="260.9" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">11 · 6%</text>
+<text x="15.0" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Operations</text>
+<rect x="150" y="73.4" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="73.4" width="237.2" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">10 · 6%</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Finance</text>
+<rect x="150" y="87.5" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="87.5" width="237.2" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">10 · 7%</text>
+<text x="15.0" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Marketing</text>
+<rect x="150" y="101.6" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="101.6" width="284.7" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">12 · 10%</text>
+<text x="15.0" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Customer Service</text>
+<rect x="150" y="115.8" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="115.8" width="142.3" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">6 · 5%</text>
+<text x="15.0" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Human Resources</text>
+<rect x="150" y="129.9" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="129.9" width="71.2" height="8" rx="4" fill="#E49A36"/>
+<text x="493.7" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="9px" font-weight="500" fill="#687C8F" text-anchor="end">3 · 3%</text>
+</g>
+<g transform="translate(28.0,548.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Performance Rating Distribution</text>
+<text x="15.0" y="55.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">1</text>
+<rect x="95" y="47.9" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="47.9" width="29.3" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="55.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">46</text>
+<text x="15.0" y="75.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">2</text>
+<rect x="95" y="67.7" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="67.7" width="86.0" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="75.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">135</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">3</text>
+<rect x="95" y="87.5" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="87.5" width="339.7" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">533</text>
+<text x="15.0" y="114.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">4</text>
+<rect x="95" y="107.3" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="107.3" width="154.2" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="114.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">242</text>
+<text x="15.0" y="134.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">5</text>
+<rect x="95" y="127.1" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="127.1" width="28.0" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="134.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">44</text>
+</g>
+<g transform="translate(546.7,548.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Average Training Hours by Department</text>
+<text x="15.0" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Information Technology</text>
+<rect x="150" y="45.1" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="45.1" width="284.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="52.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">23.1 h</text>
+<text x="15.0" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Customer Service</text>
+<rect x="150" y="59.2" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="59.2" width="276.2" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="66.7" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">22.4 h</text>
+<text x="15.0" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Marketing</text>
+<rect x="150" y="73.4" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="73.4" width="271.4" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="80.9" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">22.0 h</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Operations</text>
+<rect x="150" y="87.5" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="87.5" width="269.7" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">21.9 h</text>
+<text x="15.0" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Sales</text>
+<rect x="150" y="101.6" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="101.6" width="269.0" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="109.1" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">21.8 h</text>
+<text x="15.0" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Human Resources</text>
+<rect x="150" y="115.8" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="115.8" width="268.8" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="123.3" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">21.8 h</text>
+<text x="15.0" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Finance</text>
+<rect x="150" y="129.9" width="284.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="150" y="129.9" width="246.5" height="8" rx="4" fill="#1D9A9A"/>
+<text x="493.7" y="137.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">20.0 h</text>
+</g>
+<g transform="translate(1065.3,548.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Employment Type Distribution</text>
+<text x="15.0" y="62.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Permanent</text>
+<rect x="130" y="54.5" width="304.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="130" y="54.5" width="304.7" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="62.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">781</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Contract</text>
+<rect x="130" y="87.5" width="304.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="130" y="87.5" width="72.2" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">185</text>
+<text x="15.0" y="128.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">Intern</text>
+<rect x="130" y="120.5" width="304.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="130" y="120.5" width="13.3" height="8" rx="4" fill="#2D78B7"/>
+<text x="493.7" y="128.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">34</text>
+</g>
+<g transform="translate(28.0,706.0)">
+<rect x="0" y="0" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="16.0" y="24.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Employee Age Distribution</text>
+<text x="15.0" y="55.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">25–34</text>
+<rect x="95" y="47.9" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="47.9" width="339.7" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="55.4" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">267</text>
+<text x="15.0" y="75.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">35–44</text>
+<rect x="95" y="67.7" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="67.7" width="299.0" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="75.2" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">235</text>
+<text x="15.0" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">45–54</text>
+<rect x="95" y="87.5" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="87.5" width="290.1" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="95.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">228</text>
+<text x="15.0" y="114.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">55–65</text>
+<rect x="95" y="107.3" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="107.3" width="213.7" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="114.8" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">168</text>
+<text x="15.0" y="134.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#24384B" text-anchor="start">18–24</text>
+<rect x="95" y="127.1" width="339.6666666666667" height="8" rx="4" fill="#EFF4F8"/>
+<rect x="95" y="127.1" width="129.8" height="8" rx="4" fill="#1B5E91"/>
+<text x="493.7" y="134.6" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="500" fill="#687C8F" text-anchor="end">102</text>
+</g>
+<rect x="546.6666666666667" y="706" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="562.7" y="730.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Workforce Snapshot</text>
+<circle cx="567.6666666666667" cy="757" r="3.5" fill="#1D9A9A"/>
+<text x="580.7" y="761.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Information Technology is the largest team (200 employees).</text>
+<circle cx="567.6666666666667" cy="780" r="3.5" fill="#1D9A9A"/>
+<text x="580.7" y="784.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Karachi is the largest city hub (314).</text>
+<circle cx="567.6666666666667" cy="803" r="3.5" fill="#1D9A9A"/>
+<text x="580.7" y="807.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Most represented age band: 25–34 (267).</text>
+<rect x="1065.3333333333335" y="706" width="506.6666666666667" height="150" rx="12" fill="#FFFFFF" stroke="#E5EDF3" stroke-width="1"/>
+<text x="1081.3" y="730.0" font-family="Segoe UI, Arial, sans-serif" font-size="15px" font-weight="600" fill="#12314D" text-anchor="start">Salary &amp; People Development</text>
+<circle cx="1086.3333333333335" cy="757" r="3.5" fill="#E49A36"/>
+<text x="1099.3" y="761.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Highest average department salary: Sales (PKR 216,023).</text>
+<circle cx="1086.3333333333335" cy="780" r="3.5" fill="#E49A36"/>
+<text x="1099.3" y="784.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Highest department attrition rate: Marketing (10.2%).</text>
+<circle cx="1086.3333333333335" cy="803" r="3.5" fill="#E49A36"/>
+<text x="1099.3" y="807.0" font-family="Segoe UI, Arial, sans-serif" font-size="11px" font-weight="400" fill="#24384B" text-anchor="start">Average training hours range: 20.0–23.1 by department.</text>
+<text x="28.0" y="889.0" font-family="Segoe UI, Arial, sans-serif" font-size="10px" font-weight="400" fill="#687C8F" text-anchor="start">Static preview · filter controls are illustrative · synthetic data only · load the CSV and measures in Power BI for interactivity</text>
+</svg>

@@ -1,0 +1,25 @@
+-- Power BI measures for the HR_Analytics_Cleaned table.
+-- Create each named measure in the model, then apply its format string in Measure tools.
+
+-- Distinct employee headcount.
+Total Employees =
+DISTINCTCOUNT('HR_Analytics_Cleaned'[Employee_ID])
+
+-- Mean monthly salary in PKR. Format string: "PKR " #,##0.00
+Average Salary =
+AVERAGE('HR_Analytics_Cleaned'[Monthly_Salary_PKR])
+
+-- Distinct count of employees whose attrition flag is Yes.
+Attrition Count =
+CALCULATE(
+    DISTINCTCOUNT('HR_Analytics_Cleaned'[Employee_ID]),
+    'HR_Analytics_Cleaned'[Attrition] = "Yes"
+)
+
+-- Attrition count divided by total employee headcount. Format string: 0.00%
+Attrition Rate =
+DIVIDE([Attrition Count], [Total Employees], 0)
+
+-- Mean employee performance rating.
+Average Performance =
+AVERAGE('HR_Analytics_Cleaned'[Performance_Rating])

@@ -1,0 +1,33 @@
+HR Analytics Dashboard – Pakistan | Dataset Insights
+=============================================================
+Source: HR_Analytics_Cleaned.csv (simulated records; no real employee information).
+Rows: 1,000 | unique Employee_ID: 1,000 | columns: 17
+
+Dashboard KPI calculations (same definitions as HR_Measures.dax):
+  Total Employees: 1,000
+  Average Salary: PKR 187,975 per month
+  Attrition Count: 64
+  Attrition Rate: 6.40%
+  Average Performance: 3.10 / 5
+
+Workforce distribution:
+  Largest department: Information Technology — 200 employees (20.0%).
+  Smallest department: Human Resources — 91 employees (9.1%).
+  Largest city workforce: Karachi — 314 employees (31.4%).
+  Most represented age band: 25–34 — 267 employees.
+  Gender distribution: Male: 722 (72.2%); Female: 277 (27.7%); Non-binary: 1 (0.1%)
+  Employment type distribution: Permanent: 781 (78.1%); Contract: 185 (18.5%); Intern: 34 (3.4%)
+
+Salary and compensation:
+  Highest average department salary: Sales — PKR 216,023 per month.
+  Lowest average department salary: Human Resources — PKR 159,165 per month.
+  Difference between those department averages: PKR 56,858 (35.7% above the lower average).
+  Highest paid job-role averages are summarized in the dashboard preview (top 8 roles).
+
+Attrition, performance, and training:
+  Highest department attrition rate: Marketing — 10.2% (12 of 118 employees).
+  Attrition count by department: Information Technology: 12; Sales: 11; Operations: 10; Finance: 10; Marketing: 12; Customer Service: 6; Human Resources: 3
+  Performance rating counts: 1: 46; 2: 135; 3: 533; 4: 242; 5: 44
+  Mean annual training hours — highest: Information Technology (23.1); lowest: Finance (20.0).
+
+Interpretation note: these patterns describe this seeded synthetic sample and do not represent a real company or Pakistani workforce benchmark.
