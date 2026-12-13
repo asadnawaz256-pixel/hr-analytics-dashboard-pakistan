@@ -1,5 +1,12 @@
 # HR Analytics Dashboard – Pakistan
 
+![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-5%20measures-1F4E99)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-data%20cleaning-150458?logo=pandas&logoColor=white)
+![Dataset](https://img.shields.io/badge/dataset-1%2C000%20synthetic%20employees-4F81BD)
+![Status](https://img.shields.io/badge/status-complete-2E7D32)
+
 A Power BI portfolio project for exploring workforce composition, monthly salary, performance, training, satisfaction, and attrition in a fictional Pakistan-based company. The 1,000 employee records are **synthetic/simulated** and contain no real employee information. All insights describe this generated sample only.
 
 ![HR Analytics Dashboard – Pakistan (exported from Power BI Desktop)](HR_Analytics_Dashboard_PowerBI_Preview.png)
